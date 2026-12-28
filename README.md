@@ -1277,6 +1277,7 @@ For a developer building real projects at $0:
 |---|---|---|
 | ⭐ **Buffer** 🟢 | 3 channels, 10 scheduled posts | Cleanest free scheduling tool |
 | **Later** 🟢 | 1 social set, 14 posts/profile/month | Best for Instagram planning |
+| **Sofia** 🟢 | 4 posts per social network per month | Draft captions from photos sent via WhatsApp |
 | **Publer** 🟢 | 5 accounts, 10 scheduled posts | All major platforms |
 | **Typefully** 🟢 | Free for X/Twitter scheduling | Best for Twitter/X threads |
 | **Metricool** 🟢 | 1 brand, basic analytics | Free scheduling + analytics |
