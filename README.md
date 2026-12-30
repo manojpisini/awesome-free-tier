@@ -3091,6 +3091,7 @@ For a developer building real projects at $0:
 - **[GitHub: ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)** — Source repo; submit PRs
 - **[OSS Alt](https://ossalt.com)** — Self-hosting guides and open-source alternatives
 - **[AlternativeTo](https://alternativeto.net)** — Find alternatives to any software
+- **[Altworthy](https://altworthy.com/)** — Find alternatives to Big Tech apps with a free plan and check who owns them
 - **[Product Hunt](https://producthunt.com)** — Discover new tools
 - **[Hacker News](https://news.ycombinator.com)** — Community discussions on tools and free tiers
 
